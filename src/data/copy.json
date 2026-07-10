@@ -1,0 +1,439 @@
+{
+  "meta": {
+    "homeTitle": {
+      "en": "Riad Jennat El Mossafir · Private staffed riad in the Essaouira medina",
+      "fr": "Riad Jennat El Mossafir · Riad privatif avec services, médina d'Essaouira"
+    },
+    "homeDescription": {
+      "en": "Rent a whole riad in the heart of the Essaouira medina: 6 ensuite bedrooms, 12 guests, an on-site team, breakfast included. 4.96/5 on Airbnb.",
+      "fr": "Louez un riad entier au cœur de la médina d'Essaouira : 6 chambres avec salle de bain, 12 voyageurs, équipe sur place, petit déjeuner inclus. 4,96/5 sur Airbnb."
+    },
+    "aboutTitle": {
+      "en": "The House · Riad Jennat El Mossafir Essaouira",
+      "fr": "La Maison · Riad Jennat El Mossafir Essaouira"
+    },
+    "aboutDescription": {
+      "en": "Two patios, a fireplace lounge, a rooftop terrace with summer kitchen and a caring team. Tour the house.",
+      "fr": "Deux patios, salon avec cheminée, terrasse sur les toits avec cuisine d'été et une équipe aux petits soins. Visitez la maison."
+    },
+    "roomsTitle": {
+      "en": "The 6 Rooms · Riad Jennat El Mossafir Essaouira",
+      "fr": "Les 6 Chambres · Riad Jennat El Mossafir Essaouira"
+    },
+    "roomsDescription": {
+      "en": "Six ensuite bedrooms across two floors, including two bathtub suites. Double, queen and king beds for 12 guests.",
+      "fr": "Six chambres avec salle de bain privative sur deux étages, dont deux suites avec baignoire. Lits double, queen et king size pour 12 voyageurs."
+    },
+    "servicesTitle": {
+      "en": "Table & Wellness · Riad Jennat El Mossafir Essaouira",
+      "fr": "Table & Bien-être · Riad Jennat El Mossafir Essaouira"
+    },
+    "servicesDescription": {
+      "en": "Breakfast included, Moroccan dinners cooked on request, in-house massages and hammam, excursions arranged by Yassine.",
+      "fr": "Petit déjeuner inclus, dîners marocains cuisinés à la demande, massages et hammam dans la maison, excursions organisées par Yassine."
+    },
+    "reservationTitle": {
+      "en": "Book · Riad Jennat El Mossafir Essaouira",
+      "fr": "Réserver · Riad Jennat El Mossafir Essaouira"
+    },
+    "reservationDescription": {
+      "en": "Book the whole riad direct: send your dates on WhatsApp for a fast reply. Rates depend on season and length of stay.",
+      "fr": "Réservez le riad entier en direct : envoyez vos dates sur WhatsApp, réponse rapide. Tarif selon saison et durée du séjour."
+    },
+    "contactTitle": {
+      "en": "Contact & Directions · Riad Jennat El Mossafir Essaouira",
+      "fr": "Contact & Accès · Riad Jennat El Mossafir Essaouira"
+    },
+    "contactDescription": {
+      "en": "27bis Rue Laghrissi, Essaouira medina. Phone, WhatsApp, directions and arrival tips.",
+      "fr": "27bis Rue Laghrissi, médina d'Essaouira. Téléphone, WhatsApp, itinéraire et conseils d'arrivée."
+    }
+  },
+  "nav": {
+    "home": { "en": "Home", "fr": "Accueil" },
+    "about": { "en": "The House", "fr": "La Maison" },
+    "rooms": { "en": "The Rooms", "fr": "Les Chambres" },
+    "services": { "en": "Table & Wellness", "fr": "Table & Bien-être" },
+    "contact": { "en": "Contact", "fr": "Contact" },
+    "reservation": { "en": "Booking", "fr": "Réservation" },
+    "langToggle": { "en": "FR", "fr": "EN" }
+  },
+  "common": {
+    "cta": {
+      "reserve": { "en": "Book the house", "fr": "Réserver la maison" },
+      "reserveLong": { "en": "Book on WhatsApp", "fr": "Réserver sur WhatsApp" },
+      "call": { "en": "Call", "fr": "Appeler" },
+      "whatsapp": { "en": "WhatsApp", "fr": "WhatsApp" },
+      "directions": { "en": "Directions", "fr": "Itinéraire" },
+      "explore": { "en": "Discover the house", "fr": "Découvrir la maison" },
+      "seeRooms": { "en": "See the 6 rooms", "fr": "Voir les 6 chambres" }
+    },
+    "whatsappPrefill": {
+      "en": "Hello, we would like to book Riad Jennat El Mossafir. Our dates are:",
+      "fr": "Bonjour, nous souhaitons réserver le Riad Jennat El Mossafir. Nos dates sont :"
+    }
+  },
+  "proof": {
+    "airbnb": {
+      "score": "4,96/5",
+      "scoreEn": "4.96/5",
+      "label": { "en": "158 Airbnb reviews · Guest favorite", "fr": "158 avis Airbnb · Coup de cœur voyageurs" }
+    },
+    "booking": {
+      "score": "9,4/10",
+      "scoreEn": "9.4/10",
+      "label": { "en": "on Booking · Staff rated 10/10", "fr": "sur Booking · Personnel noté 10/10" }
+    },
+    "google": {
+      "score": "4,8/5",
+      "scoreEn": "4.8/5",
+      "label": { "en": "on Google", "fr": "sur Google" }
+    }
+  },
+  "home": {
+    "hero": {
+      "title": { "en": "A whole riad, privately yours", "fr": "Un riad entier, rien que pour vous" },
+      "subtitle": {
+        "en": "In the heart of the Essaouira medina, a six-bedroom house with its own caring team. Up to 12 guests, breakfast and housekeeping included.",
+        "fr": "Au cœur de la médina d'Essaouira, une maison de six chambres avec son équipe aux petits soins. Jusqu'à 12 voyageurs, petit déjeuner et ménage inclus."
+      }
+    },
+    "concept": {
+      "title": {
+        "en": "You are not renting a room here. You close the door on the medina, and the house is yours.",
+        "fr": "Ici, vous ne louez pas une chambre. Vous fermez la porte sur la médina, et la maison est à vous."
+      },
+      "body": {
+        "en": "Jennat El Mossafir means the traveler's paradise. Two light-filled patios, a lounge with a fireplace corner, a rooftop terrace with a summer kitchen, a massage room, and six ensuite bedrooms across two floors. The housekeeper serves breakfast every morning and looks after the house every day.",
+        "fr": "Jennat El Mossafir signifie le paradis du voyageur. Deux patios baignés de lumière, un salon avec coin cheminée, une terrasse sur les toits avec cuisine d'été, une salle de massage, et six chambres avec salle de bain sur deux étages. La gouvernante prépare le petit déjeuner chaque matin et veille sur la maison chaque jour."
+      },
+      "facts": [
+        { "value": "12", "label": { "en": "guests", "fr": "voyageurs" } },
+        { "value": "6", "label": { "en": "bedrooms, 6 bathrooms", "fr": "chambres, 6 salles de bain" } },
+        { "value": "2", "label": { "en": "patios + rooftop terrace", "fr": "patios + terrasse sur les toits" } },
+        { "value": "7/7", "label": { "en": "on-site team every day", "fr": "équipe sur place au quotidien" } }
+      ]
+    },
+    "maisonTeaser": {
+      "title": { "en": "A house that breathes", "fr": "Une maison qui respire" },
+      "body": {
+        "en": "Stone arches, green fretwork screens, zellige floors and thuya wood. An authentic medina house, kept with love.",
+        "fr": "Arcs de pierre, moucharabiehs verts, sol en zellige et bois de thuya. Une maison authentique de la médina, entretenue avec amour."
+      },
+      "link": { "en": "Tour the house", "fr": "Visiter la maison" }
+    },
+    "chambresTeaser": {
+      "title": { "en": "Six bedrooms, each with its own bathroom", "fr": "Six chambres, chacune avec sa salle de bain" },
+      "body": {
+        "en": "Double, queen and king beds across two floors, including two suites with a bathtub. Your whole tribe sleeps well.",
+        "fr": "Des lits doubles, queen et king size répartis sur deux étages, dont deux suites avec baignoire. Toute votre tribu dort bien."
+      }
+    },
+    "servicesTeaser": {
+      "title": { "en": "We cook for you, we take care of you", "fr": "On cuisine pour vous, on prend soin de vous" },
+      "body": {
+        "en": "Breakfast included every morning. Moroccan dinners cooked on request. Massages and hammam without leaving the house.",
+        "fr": "Petit déjeuner inclus chaque matin. Dîners marocains préparés à la demande. Massages et hammam sans quitter la maison."
+      },
+      "link": { "en": "Table & wellness", "fr": "Table & bien-être" }
+    },
+    "reviews": {
+      "title": { "en": "What guests say", "fr": "Ce que les voyageurs racontent" },
+      "items": [
+        {
+          "quote": {
+            "en": "The staff took wonderful care of us, a group of 12.",
+            "fr": "Le personnel était aux petits soins pour nous, groupe de 12."
+          },
+          "name": "Corinne",
+          "origin": { "en": "France · Booking.com", "fr": "France · Booking.com" }
+        },
+        {
+          "quote": {
+            "en": "Yassine and his team outdo themselves every time to welcome us like royalty. Breakfast served daily at whatever time we wanted, and perfect massages for the whole family.",
+            "fr": "Yassine et son équipe se surpassent à chaque fois pour nous accueillir comme des rois. Petit déjeuner servi chaque jour à l'heure désirée, et des massages parfaits pour toute la famille."
+          },
+          "name": "Jérôme",
+          "origin": { "en": "2nd stay · Airbnb", "fr": "2e séjour · Airbnb" }
+        },
+        {
+          "quote": {
+            "en": "The welcome and the staff were exceptional. Absolute calm in the middle of the medina. The dinner cooked to order was very good.",
+            "fr": "L'accueil et le personnel étaient exceptionnels. Un calme absolu en pleine médina. Le dîner préparé à la commande était très bon."
+          },
+          "name": "Farid",
+          "origin": { "en": "Morocco · Booking.com", "fr": "Maroc · Booking.com" }
+        }
+      ],
+      "outro": {
+        "en": "158 reviews on Airbnb, 63 on Booking, 29 on Google. Read them all.",
+        "fr": "158 avis sur Airbnb, 63 sur Booking, 29 sur Google. Lisez-les tous."
+      }
+    },
+    "location": {
+      "title": { "en": "200 metres from the market square", "fr": "À 200 mètres de la place du marché" },
+      "body": {
+        "en": "On a quiet street in the heart of the medina. The beach is a 10 minute walk, the port and ramparts close by. The airport is 14 km away, transfers arranged on request.",
+        "fr": "Dans une rue calme au cœur de la médina. La plage à 10 minutes à pied, le port et les remparts tout proches. L'aéroport à 14 km, transfert organisé sur demande."
+      }
+    },
+    "finalCta": {
+      "title": { "en": "Is the house free for your dates?", "fr": "La maison est libre pour vos dates ?" },
+      "body": {
+        "en": "Message us on WhatsApp with your dates and group size. Fast reply, rates tailored to season and length of stay.",
+        "fr": "Écrivez-nous sur WhatsApp avec vos dates et le nombre de voyageurs. Réponse rapide, tarif ajusté à la saison et à la durée du séjour."
+      }
+    }
+  },
+  "about": {
+    "hero": {
+      "title": { "en": "The house", "fr": "La maison" },
+      "lede": {
+        "en": "Push open the door of this authentic medina riad, and let the calm do the rest.",
+        "fr": "Poussez la porte de cet authentique riad de la médina, et laissez la quiétude faire le reste."
+      }
+    },
+    "patios": {
+      "title": { "en": "Two patios for living outdoors, indoors", "fr": "Deux patios pour vivre dehors, dedans" },
+      "body": {
+        "en": "The main patio, under its stone arch, hosts meals in the shade of green fretwork screens. The second, with its fireplace corner, is for cooler evenings. Everywhere, light falls from the open sky.",
+        "fr": "Le patio principal, sous son arc de pierre, sert les repas à l'ombre des moucharabiehs verts. Le second, avec coin cheminée, accueille les soirées plus fraîches. Partout, la lumière tombe du ciel ouvert."
+      }
+    },
+    "salon": {
+      "title": { "en": "Lounge, TV and quiet corners", "fr": "Salon, TV et coins tranquilles" },
+      "body": {
+        "en": "A small lounge with TV and DVDs, low sofas, leather poufs and corners to read in. The house is designed so a group of 12 can gather, or find solitude.",
+        "fr": "Un petit salon avec TV et DVD, des banquettes, des poufs en cuir et des recoins pour lire. La maison est pensée pour qu'un groupe de 12 puisse se retrouver, ou s'isoler."
+      }
+    },
+    "terrasse": {
+      "title": { "en": "The rooftop terrace", "fr": "La terrasse sur les toits" },
+      "body": {
+        "en": "White loungers, colourful cushions, and the medina stretching to the ocean. The summer kitchen is made for barbecues and dinners under the stars. This is where stays become stories.",
+        "fr": "Transats blancs, coussins colorés, et la médina à perte de vue jusqu'à l'océan. La cuisine d'été permet barbecues et dîners sous les étoiles. C'est ici que les séjours se racontent."
+      }
+    },
+    "equipe": {
+      "title": { "en": "The house team", "fr": "L'équipe de la maison" },
+      "body": {
+        "en": "Yassine welcomes you and organises your whole stay, from airport transfer to excursions. Nawel, Wafaa, Siam and Ouafa bring the house to life: breakfast, daily housekeeping, Moroccan dinners and massages. Their names come up in almost every review.",
+        "fr": "Yassine vous accueille et organise tout votre séjour, du transfert aéroport aux excursions. Nawel, Wafaa, Siam et Ouafa font vivre la maison : petit déjeuner, ménage quotidien, dîners marocains et massages. Ce sont leurs prénoms qui reviennent dans presque tous les avis."
+      },
+      "hosts": {
+        "en": "The house belongs to Fred and Manu, hosts for 12 years and Airbnb Superhosts (4.94/5 across 378 reviews).",
+        "fr": "La maison est celle de Fred et Manu, hôtes depuis 12 ans et Superhôtes Airbnb (4,94/5 sur 378 évaluations)."
+      }
+    },
+    "practical": {
+      "title": { "en": "Good to know", "fr": "Bon à savoir" },
+      "items": [
+        { "en": "Check-in 3 pm to 11 pm, checkout by 11 am", "fr": "Arrivée de 15h à 23h, départ avant 11h" },
+        { "en": "Free wifi throughout the house", "fr": "Wifi gratuit dans toute la maison" },
+        { "en": "Large equipped kitchen at your disposal", "fr": "Grande cuisine équipée à votre disposition" },
+        { "en": "Pets welcome on request, at no extra charge", "fr": "Animaux bienvenus sur demande, sans supplément" },
+        { "en": "Stairs only: not suitable for reduced mobility", "fr": "Escaliers uniquement : non adapté à la mobilité réduite" },
+        { "en": "The team speaks French, English and Arabic", "fr": "Équipe parlant français, anglais et arabe" }
+      ]
+    }
+  },
+  "roomsPage": {
+    "hero": {
+      "title": { "en": "Six bedrooms, six bathrooms", "fr": "Six chambres, six salles de bain" },
+      "lede": {
+        "en": "Set across two floors around the patios, each with its own private bathroom. Two are suites with a tadelakt bathtub.",
+        "fr": "Réparties sur deux étages autour des patios, chacune avec sa salle de bain privative. Deux sont des suites avec baignoire en tadelakt."
+      }
+    },
+    "note": {
+      "en": "The house is rented whole: all six bedrooms are yours. Linen provided, hairdryer and toiletries in every bathroom, free baby cot on request.",
+      "fr": "La maison se loue entière : les six chambres sont à vous. Literie fournie, sèche-cheveux et articles de toilette dans chaque salle de bain, lit bébé gratuit sur demande."
+    },
+    "galleryTitle": { "en": "A look inside the rooms", "fr": "Un aperçu des chambres" },
+    "galleryNote": {
+      "en": "Photos from across the six bedrooms, in the order the camera found them.",
+      "fr": "Des photos prises dans les six chambres, dans l'ordre où l'appareil les a trouvées."
+    },
+    "baths": {
+      "title": { "en": "Tadelakt bathrooms", "fr": "Salles de bain en tadelakt" },
+      "body": {
+        "en": "Walk-in showers or bathtubs depending on the room, hand-polished tadelakt walls. Towels provided.",
+        "fr": "Douches à l'italienne ou baignoires selon la chambre, murs en tadelakt cirés à la main. Serviettes fournies."
+      }
+    },
+    "cta": {
+      "en": "Tell us how many you are, and we will suggest the best room arrangement.",
+      "fr": "Dites-nous combien vous êtes, nous vous conseillons la répartition des chambres."
+    }
+  },
+  "rooms": [
+    {
+      "id": "1",
+      "name": { "en": "Bedroom 1", "fr": "Chambre 1" },
+      "bed": { "en": "Double bed", "fr": "Lit double" }
+    },
+    {
+      "id": "2",
+      "name": { "en": "Bedroom 2", "fr": "Chambre 2" },
+      "bed": { "en": "Queen-size bed", "fr": "Lit queen size" }
+    },
+    {
+      "id": "3",
+      "name": { "en": "Bedroom 3", "fr": "Chambre 3" },
+      "bed": { "en": "King-size bed", "fr": "Lit king size" }
+    },
+    {
+      "id": "4",
+      "name": { "en": "Bedroom 4", "fr": "Chambre 4" },
+      "bed": { "en": "Double bed", "fr": "Lit double" }
+    },
+    {
+      "id": "5",
+      "name": { "en": "Bedroom 5", "fr": "Chambre 5" },
+      "bed": { "en": "Queen-size bed", "fr": "Lit queen size" }
+    },
+    {
+      "id": "6",
+      "name": { "en": "Bedroom 6", "fr": "Chambre 6" },
+      "bed": { "en": "King-size bed", "fr": "Lit king size" }
+    }
+  ],
+  "services": {
+    "hero": {
+      "title": { "en": "Table & wellness", "fr": "Table & bien-être" },
+      "lede": {
+        "en": "The real difference from a hotel: here, the house looks after you, at your own pace.",
+        "fr": "La vraie différence avec un hôtel : ici, la maison s'occupe de vous, à votre rythme."
+      }
+    },
+    "breakfast": {
+      "title": { "en": "Breakfast included, every morning", "fr": "Petit déjeuner inclus, chaque matin" },
+      "body": {
+        "en": "Prepared and served by the housekeeper, at the time you choose, in the patio or on the terrace. Vegetarian and gluten-free options.",
+        "fr": "Préparé et servi par la gouvernante, à l'heure que vous choisissez, au patio ou sur la terrasse. Options végétariennes et sans gluten."
+      }
+    },
+    "dinners": {
+      "title": { "en": "Moroccan dinners on request", "fr": "Dîners marocains à la demande" },
+      "body": {
+        "en": "Tagines, couscous and seasonal dishes cooked in the house by Nawel, Wafaa, Siam and Ouafa. Themed dinners and cooking classes available, at extra cost.",
+        "fr": "Tajines, couscous et plats de saison cuisinés dans la maison par Nawel, Wafaa, Siam et Ouafa. Dîners à thème et cours de cuisine possibles, en supplément."
+      }
+    },
+    "wellness": {
+      "title": { "en": "Massages and hammam at home", "fr": "Massages et hammam à la maison" },
+      "body": {
+        "en": "A massage room up on the top floor: back massages, couples massages, authentic hammam rituals. No appointment across town needed, at extra cost.",
+        "fr": "Une salle de massage sous les toits : massages du dos, en duo, rituels hammam authentiques. Sans rendez-vous à l'autre bout de la ville, en supplément."
+      }
+    },
+    "excursions": {
+      "title": { "en": "Excursions, transfers, local advice", "fr": "Excursions, transferts, conseils" },
+      "body": {
+        "en": "Yassine arranges your airport transfers, excursions and activities: surfing and kitesurfing, horse riding, golf, quad biking. He knows Essaouira inside out.",
+        "fr": "Yassine organise vos transferts aéroport, vos excursions et vos activités : surf et kitesurf, équitation, golf, quad. Il connaît Essaouira comme sa poche."
+      }
+    },
+    "pricingNote": {
+      "en": "Breakfast and daily housekeeping are included in the rental. Other services carry an extra charge, with prices given on site or on request.",
+      "fr": "Petit déjeuner et ménage quotidien sont inclus dans la location. Les autres services sont en supplément, aux tarifs communiqués sur place ou sur demande."
+    },
+    "quote": {
+      "text": {
+        "en": "The three ladies took care of us, with two incredible dinners in the riad and the unique experience of an authentic hammam. Welcome tea and fresh roses.",
+        "fr": "Les trois dames se sont occupées de nous, avec deux dîners incroyables dans le riad et l'expérience unique d'un hammam authentique. Thé de bienvenue et roses fraîches."
+      },
+      "name": "Erin",
+      "origin": { "en": "Pennsylvania · Airbnb", "fr": "Pennsylvanie · Airbnb" }
+    }
+  },
+  "reservation": {
+    "hero": {
+      "title": { "en": "Book the house", "fr": "Réserver la maison" },
+      "lede": {
+        "en": "Send your request in 30 seconds. We reply quickly, usually within the hour.",
+        "fr": "Envoyez votre demande en 30 secondes. Nous répondons rapidement, en général dans l'heure."
+      }
+    },
+    "form": {
+      "title": { "en": "Your booking request", "fr": "Votre demande de réservation" },
+      "checkin": { "en": "Arrival date", "fr": "Date d'arrivée" },
+      "checkout": { "en": "Departure date", "fr": "Date de départ" },
+      "guests": { "en": "Number of guests", "fr": "Nombre de voyageurs" },
+      "name": { "en": "Your first name (optional)", "fr": "Votre prénom (optionnel)" },
+      "message": { "en": "A word about your stay (optional)", "fr": "Un mot sur votre séjour (optionnel)" },
+      "send": { "en": "Send the request on WhatsApp", "fr": "Envoyer la demande sur WhatsApp" },
+      "dateError": {
+        "en": "The departure date must be after the arrival date.",
+        "fr": "La date de départ doit être après la date d'arrivée."
+      },
+      "hint": {
+        "en": "The button opens WhatsApp with your message prefilled. Nothing is stored on this site.",
+        "fr": "Le bouton ouvre WhatsApp avec votre message prérempli. Rien n'est enregistré sur ce site."
+      },
+      "msgIntro": {
+        "en": "Hello, we would like to book Riad Jennat El Mossafir (the whole house).",
+        "fr": "Bonjour, nous souhaitons réserver le Riad Jennat El Mossafir (maison entière)."
+      }
+    },
+    "why": {
+      "title": { "en": "Why book direct?", "fr": "Pourquoi réserver en direct ?" },
+      "items": [
+        {
+          "en": "Direct contact with the house, before and during your stay",
+          "fr": "Contact direct avec la maison, avant et pendant le séjour"
+        },
+        {
+          "en": "Rates tailored to season and length of stay, no middleman",
+          "fr": "Tarif ajusté à la saison et à la durée, sans intermédiaire"
+        },
+        {
+          "en": "Special requests arranged in advance: dinners, transfers, a birthday cake",
+          "fr": "Demandes spéciales organisées à l'avance : dîners, transferts, gâteau d'anniversaire"
+        }
+      ]
+    },
+    "altOta": {
+      "en": "Prefer to book through a platform? The house is also on Airbnb and Booking.com.",
+      "fr": "Vous préférez passer par une plateforme ? La maison est aussi sur Airbnb et Booking.com."
+    },
+    "trust": {
+      "en": "Check-in between 3 pm and 11 pm. Yassine meets you at the car park and walks you to the house.",
+      "fr": "Arrivée entre 15h et 23h. Yassine vient vous chercher au parking et vous guide à pied jusqu'à la maison."
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "title": { "en": "Find us", "fr": "Nous trouver" },
+      "lede": {
+        "en": "In the heart of the Essaouira medina, on a quiet street 200 metres from the market square.",
+        "fr": "En plein cœur de la médina d'Essaouira, dans une rue calme à 200 mètres de la place du marché."
+      }
+    },
+    "addressLabel": { "en": "Address", "fr": "Adresse" },
+    "phoneLabel": { "en": "Phone & WhatsApp", "fr": "Téléphone & WhatsApp" },
+    "hoursLabel": { "en": "Check-in", "fr": "Arrivées" },
+    "hoursValue": { "en": "3 pm to 11 pm, checkout by 11 am", "fr": "De 15h à 23h, départ avant 11h" },
+    "arrival": {
+      "title": { "en": "How to arrive", "fr": "Comment arriver" },
+      "body": {
+        "en": "The medina is pedestrian. Park at the nearest public car park (around 2 € per day) and let us know your arrival time: Yassine will meet you and walk you to the house. Essaouira-Mogador airport is 14 km away, transfers arranged on request.",
+        "fr": "La médina est piétonne. Garez-vous au parking public le plus proche (environ 2 € par jour) et prévenez-nous de votre heure d'arrivée : Yassine vient vous chercher et vous guide jusqu'à la maison. Aéroport d'Essaouira-Mogador à 14 km, transfert organisé sur demande."
+      }
+    },
+    "otaTitle": { "en": "Our reviews online", "fr": "Nos avis en ligne" }
+  },
+  "footer": {
+    "tagline": {
+      "en": "The traveler's paradise, in the heart of the Essaouira medina.",
+      "fr": "Le paradis du voyageur, au cœur de la médina d'Essaouira."
+    },
+    "contactTitle": { "en": "Contact", "fr": "Contact" },
+    "exploreTitle": { "en": "Explore", "fr": "Explorer" },
+    "rights": { "en": "All rights reserved.", "fr": "Tous droits réservés." },
+    "directNote": {
+      "en": "House photos from our Booking and Airbnb galleries.",
+      "fr": "Photos de la maison issues de nos galeries Booking et Airbnb."
+    }
+  }
+}
